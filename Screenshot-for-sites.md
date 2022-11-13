@@ -1,3 +1,11 @@
 ## Gmail
 
 <img width="1056" alt="image" src="https://user-images.githubusercontent.com/62473795/201508033-aa2c6fe5-8da4-47f1-b652-f9847eb5e92d.png">
+
+## Telegram
+
+<img width="748" alt="image" src="https://user-images.githubusercontent.com/62473795/201508111-d457e9ec-bb9c-4ef4-b958-2c139c8f00a8.png">
+
+## Discord
+
+<img width="1054" alt="image" src="https://user-images.githubusercontent.com/62473795/201508166-96942b64-5571-4135-b09a-5c5f500b5d09.png">
