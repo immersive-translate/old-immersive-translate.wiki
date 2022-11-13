@@ -1,6 +1,10 @@
 Welcome to the immersive-translate wiki!
 
-这里会张贴一些使用的小技巧，所有人都可以编辑～
+这里会张贴一些使用的小技巧和帮助信息，所有人都可以编辑～
+
+- [页面自定义规则教程](Special-Rules-Tutorial)
+- [用户案例截图](Screenshot-for-sites)
+
 
 ## PDF 翻译
 
