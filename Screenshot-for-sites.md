@@ -17,3 +17,7 @@
 ## Slack
 
 <img width="1679" alt="image" src="https://user-images.githubusercontent.com/62473795/201837988-4e65b351-0294-4f4e-a550-8f9fe66a0e84.png">
+
+## Stackoverflow
+
+<img width="1364" alt="image" src="https://user-images.githubusercontent.com/62473795/202239470-b564967b-a3b4-42ca-9202-d741c7d63aa1.png">
