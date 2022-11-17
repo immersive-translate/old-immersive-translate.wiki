@@ -9,7 +9,7 @@
 打开终端（命令行）
 <img width="235" alt="image" src="https://user-images.githubusercontent.com/116051360/202379960-099bc119-4eb6-4c39-8494-30f78bb9a84b.png">
 
-2. 在终端里克隆这个仓库：
+2. 克隆这个仓库：
 
 > 你应该把该仓库存放在一个长期位置中，以 `~/projects` 为例：
 
@@ -19,6 +19,7 @@ git clone https://github.com/immersive-translate/immersive-translate.git
 ```
 <img width="596" alt="image" src="https://user-images.githubusercontent.com/116051360/202380457-a59724f2-5332-4ff4-b0d8-1741757dcc25.png">
 
+<img width="901" alt="image" src="https://user-images.githubusercontent.com/116051360/202380641-857de506-3ebe-449d-9e1e-90475d3afde0.png">
 
 3. 安装依赖
 
