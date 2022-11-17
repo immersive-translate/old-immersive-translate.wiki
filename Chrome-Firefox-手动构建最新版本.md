@@ -17,6 +17,8 @@
 cd ~/projects
 git clone https://github.com/immersive-translate/immersive-translate.git
 ```
+<img width="596" alt="image" src="https://user-images.githubusercontent.com/116051360/202380457-a59724f2-5332-4ff4-b0d8-1741757dcc25.png">
+
 
 3. 安装依赖
 
