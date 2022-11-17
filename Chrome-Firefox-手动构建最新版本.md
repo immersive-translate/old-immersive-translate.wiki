@@ -46,8 +46,9 @@ npm run build
 5. 安装到浏览器
 
 Chrome用户打开扩展管理页面`chrome://extensions`,开启`开发者模式`，然后选择 `加载解压缩的扩展`，选择 `dist/chrome` 文件夹即可。
-
+![image](https://user-images.githubusercontent.com/116051360/202387204-e0e8f554-6cd3-4f97-87b7-5a244b19876c.png)
 Firefox用户，打开`about:debugging`页面，点击`此Firefox`，选择`载入临时附加组件`，然后选择`dist/firefox`文件夹即可。
+
 
 ## 更新的时候的操作
 
