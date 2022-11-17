@@ -7,10 +7,12 @@
 1. 该项目依赖Nodejs构建，所以你应该按照[nodejs官网](https://nodejs.org/en/)的提示，在本机下载 Nodejs 并安装。
 
 在操作前，需要有命令行工具
-打开终端——运行‘代码’——提示下载命令行工具——完成下载
+打开终端——运行‘代码’——提示下载命令行工具——完成下载,图例如下:
+
 <img width="235" alt="image" src="https://user-images.githubusercontent.com/116051360/202379960-099bc119-4eb6-4c39-8494-30f78bb9a84b.png">
 <img width="866" alt="image" src="https://user-images.githubusercontent.com/116051360/202381265-2bbb0881-4bd1-4d23-9966-bb1d94e1dd69.png">
 <img width="769" alt="image" src="https://user-images.githubusercontent.com/116051360/202381274-574a6814-0c91-43cc-b68d-d2b14f4f9c10.png">
+<img width="553" alt="image" src="https://user-images.githubusercontent.com/116051360/202383342-51815b70-d73d-4a7d-aa46-ed08bb475435.png">
 
 2. 克隆这个仓库：
 
@@ -20,6 +22,7 @@
 cd ~/projects
 git clone https://github.com/immersive-translate/immersive-translate.git
 ```
+<img width="563" alt="image" src="https://user-images.githubusercontent.com/116051360/202383266-c9dd4bc8-c6bc-4903-a96e-688378828d2c.png">
 
 
 
