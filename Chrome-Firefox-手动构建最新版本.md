@@ -40,6 +40,8 @@ npm run build
 ```
 
 至此 chrome 和 firefox 的安装包就已经构建好了，它们位于`dist/chrome`,和`dist/firefox` 下。
+<img width="538" alt="image" src="https://user-images.githubusercontent.com/116051360/202386524-c79dbda2-fdfb-41e6-8cef-714f3dc61ad0.png">
+
 
 5. 安装到浏览器
 
