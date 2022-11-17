@@ -1,10 +1,10 @@
 很多用户想安装项目最新的代码，而不是 [https://github.com/immersive-translate/immersive-translate/releases](release)里的下载包。
 
-这是很明智的选择！用这种方式，你可以保持和项目的同步，并且不需要每次都卸载/安装新的压缩包。 每次想更新的时候只需要 `git pull` 即可，以下介绍详细步骤：
+这是很明智的选择！用这种方式，你可以始终保持和项目的同步，并且不需要每次都卸载/安装新的压缩包。 每次想更新的时候只需要 `git pull` 即可，以下介绍详细步骤：
 
 ## 首次运行
 
-1. 该项目依赖Nodejs构建，所以你应该安装[nodejs官网](https://nodejs.org/en/)的提示，在本机下载Nodejs并安装。
+1. 该项目依赖Nodejs构建，所以你应该按照[nodejs官网](https://nodejs.org/en/)的提示，在本机下载 Nodejs 并安装。
 2. 克隆这个仓库：
 
 > 你应该把该仓库存放在一个长期位置中，以 `~/projects` 为例：
