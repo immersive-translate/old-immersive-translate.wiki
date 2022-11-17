@@ -5,7 +5,11 @@
 ## 首次运行
 
 1. 该项目依赖Nodejs构建，所以你应该按照[nodejs官网](https://nodejs.org/en/)的提示，在本机下载 Nodejs 并安装。
-2. 克隆这个仓库：
+
+打开终端（命令行）
+<img width="235" alt="image" src="https://user-images.githubusercontent.com/116051360/202379960-099bc119-4eb6-4c39-8494-30f78bb9a84b.png">
+
+2. 在终端里克隆这个仓库：
 
 > 你应该把该仓库存放在一个长期位置中，以 `~/projects` 为例：
 
