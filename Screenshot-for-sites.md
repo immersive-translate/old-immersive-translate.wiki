@@ -21,3 +21,9 @@
 ## Stackoverflow
 
 <img width="1364" alt="image" src="https://user-images.githubusercontent.com/62473795/202239470-b564967b-a3b4-42ca-9202-d741c7d63aa1.png">
+
+## app.daily.dev
+
+![2022-11-18 12 42 23](https://user-images.githubusercontent.com/62473795/202618535-d66a1f37-2528-48b2-a8f2-2e1d2937bdf2.jpg)
+
+![2022-11-18 12 42 18](https://user-images.githubusercontent.com/62473795/202618560-ab420028-c0ae-430f-8c7d-c31e65786365.jpg)
