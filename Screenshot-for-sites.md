@@ -27,3 +27,7 @@
 ![2022-11-18 12 42 23](https://user-images.githubusercontent.com/62473795/202618535-d66a1f37-2528-48b2-a8f2-2e1d2937bdf2.jpg)
 
 ![2022-11-18 12 42 18](https://user-images.githubusercontent.com/62473795/202618560-ab420028-c0ae-430f-8c7d-c31e65786365.jpg)
+
+## Mastodon
+
+<img width="1237" alt="image" src="https://user-images.githubusercontent.com/62473795/202671809-85899e80-946a-45c8-996a-e21f7804238f.png">
