@@ -31,3 +31,8 @@
 ## Mastodon
 
 <img width="1237" alt="image" src="https://user-images.githubusercontent.com/62473795/202671809-85899e80-946a-45c8-996a-e21f7804238f.png">
+
+## kyivindependent.com
+
+<img width="1275" alt="image" src="https://user-images.githubusercontent.com/62473795/203548899-53b1a121-ad56-48fa-a381-89e85ce1bb2d.png">
+
